@@ -1,0 +1,93 @@
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+form {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 16px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 18px;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    color: #34495e;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.actions {
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 60px; /* 調整左右間距 */
+}
+
+.left, .right {
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.left {
+    background-color: skyblue;
+    color: white;
+}
+
+.right {
+    background-color: #e751a1;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+
+input[type="submit"], .cancel {
+    padding: 12px 24px;
+    margin-right: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: skyblue;
+    color: white;
+}
+
+.cancel {
+    background-color: #e751a1;
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,113 @@
+ body {
+        font-family: "Microsoft JhengHei", sans-serif;
+        background-color: #f0f4f8;
+        margin: 0;
+        padding: 20px;
+        font-size: 20px;
+    }
+
+    .nav-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 8px 16px;
+        background-color: #3498db;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+        margin-left: 10px;
+    }
+
+    .btn:hover {
+        background-color: #2980b9;
+    }
+
+    form {
+        margin: 20px 0;
+        background-color: #ffffff;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    input[type="text"] {
+        padding: 6px;
+        width: 200px;
+        margin-right: 8px;
+    }
+
+    input[type="submit"], a.btn-inline {
+        padding: 6px 12px;
+        margin-right: 5px;
+        background-color: #2ecc71;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        text-decoration: none;
+        font-size: 20px;
+    }
+
+    input[type="submit"]:hover, a.btn-inline:hover {
+        background-color: #27ae60;
+    }
+
+    .spot-card {
+        background-color: #ffffff;
+        padding: 15px;
+        margin: 15px 0;
+        border-left: 5px solid #3498db;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .spot-card strong {
+        color: #34495e;
+    }
+
+    .spot-card a {
+        text-decoration: none;
+        color: #e74c3c;
+        margin-right: 10px;
+    }
+
+    .spot-card a:hover {
+        text-decoration: underline;
+    }
+
+    .title-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+   
+    .footer {
+        text-align: center;
+        margin-top: 40px;
+    }
+    .scroll-buttons {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        /* 套用在這兩顆半透明按鈕上 */
+        .scroll-buttons .btn {
+            opacity: 0.6;
+            transition: opacity 0.2s ease;
+        }
+
+        .scroll-buttons .btn:hover {
+            opacity: 1;
+        }
